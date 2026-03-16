@@ -24,7 +24,7 @@ def convert_to_grayscale(image):
     grayscale_img = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
     return grayscale_img
 
-image = load_and_save("images/face1.jpg")
+image = load_and_save("images/face2.jpg")
 if image is not None:
     grayscale_img = convert_to_grayscale(image)
     print(grayscale_img.shape)
@@ -42,5 +42,5 @@ if image is not None:
             haar_image = cv2.rectangle(sample, (x,y), (x+w, y+h), (255, 0, 0), 2)
     
     # task 6
-    print(f"Number of faces are {len(faces)}")
-    cv2.imwrite(("output/haar_image.jpg"), haar_image)
+        print(f"Number of faces are {len(faces)}")
+        cv2.imwrite(("output/haar_image.jpg"), haar_image)
