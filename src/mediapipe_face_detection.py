@@ -34,7 +34,7 @@ def convert_to_RGB(image):
     rgb_image = cv2.cvtColor(image, cv2.COLOR_BGR2RGB)
     return rgb_image
 
-image = load_and_save("images/face2.jpg")
+image = load_image("images/face2.jpg")
 if image is not None:
     rgb_image = convert_to_RGB(image)
     sample = image.copy()
