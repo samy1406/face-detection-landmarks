@@ -11,7 +11,7 @@ options = FaceDetectorOptions(
     running_mode=VisionRunningMode.IMAGE,
     min_detection_confidence=0.7)
 # task 1
-def load_and_save(image_path, save=0, save_path=None):
+def load_image(image_path, save=0, save_path=None):
     if image_path is not None:
         image = cv2.imread(image_path)
         if image is not None:
